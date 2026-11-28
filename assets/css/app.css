@@ -508,3 +508,21 @@ body.nav-loading main,body.nav-loading .foot{display:none}
 .ib-note{margin:-4px 14px 14px;padding:10px 12px;border-radius:14px;background:#1c1c1c;color:#d6d6d6;font-size:12.5px;line-height:1.9}
 @media(prefers-reduced-motion:reduce){.ib,.ib-body,.ib-grid{transition:none}}
 @media (display-mode: standalone){.hdr{padding-top:env(safe-area-inset-top)}.topbar{padding-top:calc(9px + env(safe-area-inset-top))}}
+
+/* ---------- آیکون دسته‌بندی‌ها ---------- */
+.circ.icon{background:#f3f3f3;display:grid;place-items:center;color:#0a0a0a;transition:background .2s,color .2s}
+.circ.icon .cic{width:46%;height:46%;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.circ.lg.icon{border-radius:50%}
+.cat-row a:hover .circ.icon,.cat-grid a:hover .circ.icon{background:#0a0a0a;color:#fff}
+.cats-side button.on .circ.icon{background:#0a0a0a;color:#fff}
+.cats-side .circ.icon{background:#fff}.cats-side button.on .circ.icon{background:#0a0a0a}
+
+/* ---------- اسکرول روان شیت دسته‌بندی ---------- */
+.sheet-cats{height:auto;min-height:min(520px,70dvh);max-height:86dvh}
+.cats-layout{min-height:0}
+.cats-side,.cats-main{min-height:0;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:none}
+.cats-side::-webkit-scrollbar,.cats-main::-webkit-scrollbar{display:none}
+@media(min-width:900px){.sheet-cats{height:auto;min-height:520px;max-height:80dvh}}
+
+/* ---------- جعبه جستجو: مخفی شدن متن راهنما هنگام تایپ ---------- */
+.search.has-val .search-ph,.search:focus-within .search-ph{display:none}

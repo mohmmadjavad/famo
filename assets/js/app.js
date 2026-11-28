@@ -82,6 +82,15 @@
     $$('.cats-panel').forEach(p => p.classList.toggle('on', p.id === b.dataset.tab));
   }));
 
+
+  /* جعبه جستجو: وقتی فوکوس دارد یا متنی در آن هست، متن راهنمای چرخان پنهان شود */
+  (function () {
+    const f = $('.search'), i = $('#q'); if (!f || !i) return;
+    const sync = () => f.classList.toggle('has-val', i.value !== '');
+    ['input', 'change', 'keyup', 'blur'].forEach(ev => i.addEventListener(ev, sync)); sync();
+    window.addEventListener('pageshow', sync);
+  })();
+
   /* rotating search placeholder */
   const rot = $('#rot');
   if (rot && FAMO.rot && FAMO.rot.length > 1) {
