@@ -526,3 +526,7 @@ body.nav-loading main,body.nav-loading .foot{display:none}
 
 /* ---------- جعبه جستجو: مخفی شدن متن راهنما هنگام تایپ ---------- */
 .search.has-val .search-ph,.search:focus-within .search-ph{display:none}
+
+/* ---------- اصلاح اسکرول لمسی: ریل‌های افقی نباید اسکرول عمودی صفحه را بگیرند ---------- */
+.rail,.cat-row,.gal-track,.chat-chips,.sk-rail,.sk-circles,.sk-gal{overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+.rail img,.gal-track img,.card-img img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
