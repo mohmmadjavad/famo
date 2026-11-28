@@ -1,5 +1,5 @@
 /* FAMO service worker — کش فایل‌های ثابت + صفحه آفلاین. صفحات پویا همیشه از شبکه گرفته می‌شوند. */
-const VERSION = 'v2';
+const VERSION = 'v4';
 const STATIC = 'famo-static-' + VERSION, IMG = 'famo-img-' + VERSION;
 const SCOPE = self.registration.scope;
 const OFFLINE = new URL('offline.html', SCOPE).href;
@@ -31,6 +31,10 @@ self.addEventListener('fetch', e => {
   const isStatic = /\.(css|js|woff2?)$/i.test(url.pathname);
   if (!isImg && !isStatic) return;
   const cacheName = isImg ? IMG : STATIC;
+  if (isStatic) {   // کد (CSS/JS): اول شبکه، تا به‌روزرسانی‌ها بلافاصله اعمال شوند
+    e.respondWith(caches.open(cacheName).then(cache => fetch(req, { cache: 'no-cache' }).then(res => { if (res && res.ok) cache.put(req, res.clone()); return res; }).catch(() => cache.match(req))));
+    return;
+  }
   e.respondWith(caches.open(cacheName).then(async cache => {
     const hit = await cache.match(req);
     const net = fetch(req).then(res => { if (res && res.ok) { cache.put(req, res.clone()); if (isImg) trim(IMG, 120); } return res; }).catch(() => hit);
