@@ -411,7 +411,6 @@ body.checkout .wiz{height:calc(100dvh - 48px)}
 .rk-section{margin:0;background:#fff}
 .rk-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .rk-stage{position:relative;background:#fff;padding:12px 0 18px;overflow:hidden}
-.rk-bg{position:absolute;left:0;right:0;top:-.25em;z-index:0;font-family:var(--latin);font-weight:700;font-size:clamp(110px,30vw,340px);letter-spacing:.06em;padding-left:.06em;line-height:1;color:#000;text-align:center;direction:ltr;white-space:nowrap;pointer-events:none;user-select:none}
 .rk-track{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0;position:relative;z-index:1}
 .rk-track::-webkit-scrollbar{display:none}
 .rk-row{position:relative;padding-inline:var(--pad);display:flex;align-items:flex-start;gap:0;width:max-content;min-width:100%;justify-content:flex-start;padding-top:22px;padding-bottom:56px;transition:padding-bottom .35s ease}

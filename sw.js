@@ -1,5 +1,5 @@
 /* FAMO service worker — کش فایل‌های ثابت + صفحه آفلاین. صفحات پویا همیشه از شبکه گرفته می‌شوند. */
-const VERSION = 'v4';
+const VERSION = 'v5';
 const STATIC = 'famo-static-' + VERSION, IMG = 'famo-img-' + VERSION;
 const SCOPE = self.registration.scope;
 const OFFLINE = new URL('offline.html', SCOPE).href;
