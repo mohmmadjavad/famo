@@ -410,10 +410,10 @@ body.checkout .wiz{height:calc(100dvh - 48px)}
 /* رگال لباس */
 .rk-section{margin:0;background:#fff}
 .rk-h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.rk-stage{position:relative;background:#fff;padding:36px 0 22px;overflow:hidden}
+.rk-stage{position:relative;background:#fff;padding:36px 0 0;overflow:hidden}
 .rk-track{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0;position:relative;z-index:1}
 .rk-track::-webkit-scrollbar{display:none}
-.rk-row{position:relative;padding-inline:var(--pad);display:flex;align-items:flex-start;gap:0;width:max-content;min-width:100%;justify-content:flex-start;padding-top:18px;padding-bottom:44px;transition:padding-bottom .35s ease}
+.rk-row{position:relative;padding-inline:var(--pad);display:flex;align-items:flex-start;gap:0;width:max-content;min-width:100%;justify-content:flex-start;padding-top:18px;padding-bottom:6px;transition:padding-bottom .35s ease}
 .rk-row.rk-has-open{padding-bottom:120px}
 .rk-row::before{content:"";position:absolute;top:12px;left:0;right:0;height:2px;border-radius:2px;background:#1c1c1c;box-shadow:none}
 .rk-item{position:relative;display:block;flex:0 0 auto;width:var(--cw,62px);margin-bottom:calc(-1 * var(--gb,0px));cursor:pointer;transition:width .6s cubic-bezier(.2,.85,.25,1);-webkit-tap-highlight-color:transparent}
@@ -444,7 +444,7 @@ body.checkout .wiz{height:calc(100dvh - 48px)}
 @keyframes rkSway{0%,100%{transform:rotate(-.35deg)}50%{transform:rotate(.35deg)}}
 .rk-section.rk-paused .rk-sway{animation-play-state:paused}
 @media(min-width:900px){
-  .rk-stage{padding:56px 0 30px}
+  .rk-stage{padding:56px 0 8px}
   .rk-row{justify-content:center}
   .rk-garment{height:250px}.rk-hanger{width:50px;height:30px;margin-left:-25px}
   .rk-item{width:var(--cw,84px)}
